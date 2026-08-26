@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Full+Stack+Developer+%40+Softsuave;Angular+%2B+ASP.NET+Core+Specialist;900%2B+LeetCode+%7C+800%2B+solved+%7C+80%2B+contests;Building+scalable+enterprise+web+apps)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Full+Stack+Developer+%40+Softsuave;Angular+%2B+ASP.NET+Core+Specialist;900%2B+LeetCode+%7C+1700%2B+solved+%7C+80%2B+contests;Building+scalable+enterprise+web+apps)](https://git.io/typing-svg)
 
 <a href="https://linkedin.com/in/r-sridharr"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
 <a href="https://portfolio-sri31.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white"/></a>
