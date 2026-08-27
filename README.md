@@ -112,7 +112,7 @@ public class SridharR : FullStackDeveloper
 
 ### 💼 Work Experience
 <details open>
-<summary><b>🏢 Rial.io</b> — Associate Engineer &nbsp;·&nbsp; <i>2026 – Present</i></summary>
+<summary><b>🏢 Rival.io</b> — Associate Engineer &nbsp;·&nbsp; <i>2026 – Present</i></summary>
 
 <br>
 
