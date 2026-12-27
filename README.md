@@ -89,7 +89,7 @@ public class SridharR : FullStackDeveloper
 
 <!-- ══════════════════ 5 & 6. GITHUB STATS + TOP LANGUAGES ══════════════════ -->
 
-### 📊 GitHub Analytics
+### 📊 GitHub Analytic
 
 <!-- ══════════════════ 7. STREAK STATS ══════════════════ -->
 
